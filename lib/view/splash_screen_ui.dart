@@ -40,9 +40,9 @@ class _SplashScreenUiState extends State<SplashScreenUi> {
                     color: const Color.fromARGB(255, 48, 47, 47)
                         .withOpacity(0.3), // ความเข้มเงา
 
-                    blurRadius: 15, // 🔥 ความฟุ้งของเงา (ยิ่งมากยิ่งนุ่ม)
+                    blurRadius: 15, // ความฟุ้งของเงา 
 
-                    offset: Offset(0, 8), // 🔥 ตำแหน่งเงา (ลงล่าง)
+                    offset: Offset(0, 8), // ตำแหน่งเงา 
                   ),
                 ],
               ),

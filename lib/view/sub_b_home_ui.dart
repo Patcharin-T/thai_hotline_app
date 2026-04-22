@@ -10,9 +10,8 @@ class SubBHomeUi extends StatefulWidget {
 }
 
 class _SubBHomeUiState extends State<SubBHomeUi> {
-
   //Method โทรออก
-  Future<void>_makePhoneCall(String phoneNumber) async {
+  Future<void> _makePhoneCall(String phoneNumber) async {
     final Uri launchUri = Uri(
       scheme: 'tel',
       path: phoneNumber,
@@ -22,22 +21,45 @@ class _SubBHomeUiState extends State<SubBHomeUi> {
 
   // List เก็บข้อมูลสายด่วน (มาจากไฟล์model)
   List<Hotline> hotlineList = [
-    Hotline(title: 'เหตุด่วนเหตุร้าย', phone: '191', image: 'assets/images/rtp.png'),
-    Hotline(title: 'แจ้งไฟไหม้-สัตว์เข้าบ้าน', phone: '199', image: 'assets/images/fard.png'),
-    Hotline(title: 'สายด่วนรถหาย(ตำรวจแห่งชาติ)', phone: '1192', image: 'assets/images/rtp.png'),
-    Hotline(title: 'อุบัติเหตุทางน้ำ', phone: '1196', image: 'assets/images/md.png'),
+    Hotline(
+        title: 'เหตุด่วนเหตุร้าย',
+        phone: '191',
+        image: 'assets/images/rtp.png'),
+    Hotline(
+        title: 'แจ้งไฟไหม้-สัตว์เข้าบ้าน',
+        phone: '199',
+        image: 'assets/images/fard.png'),
+    Hotline(
+        title: 'สายด่วนรถหาย(ตำรวจแห่งชาติ)',
+        phone: '1192',
+        image: 'assets/images/rtp.png'),
+    Hotline(
+        title: 'อุบัติเหตุทางน้ำ',
+        phone: '1196',
+        image: 'assets/images/md.png'),
     Hotline(title: 'แจ้งคนหาย', phone: '1300', image: 'assets/images/pmd.png'),
-    Hotline(title: 'ศูนย์ปลอดภัยคมนาคม', phone: '1356', image: 'assets/images/mot.jpg'),
-    Hotline(title: 'หน่วยแพทย์กู้ชีพ', phone: '1554', image: 'assets/images/abl.png'),
-    Hotline(title: 'ศูนย์เอราวัณ', phone: '1646', image: 'assets/images/bkems.jpg'),
-    Hotline(title: 'เจ็บป่วยฉุกเฉิน', phone: '1669', image: 'assets/images/niem.png'),
+    Hotline(
+        title: 'ศูนย์ปลอดภัยคมนาคม',
+        phone: '1356',
+        image: 'assets/images/mot.jpg'),
+    Hotline(
+        title: 'หน่วยแพทย์กู้ชีพ',
+        phone: '1554',
+        image: 'assets/images/abl.png'),
+    Hotline(
+        title: 'ศูนย์เอราวัณ', phone: '1646', image: 'assets/images/bkems.jpg'),
+    Hotline(
+        title: 'เจ็บป่วยฉุกเฉิน',
+        phone: '1669',
+        image: 'assets/images/niem.png'),
   ];
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.grey[200],
-      body: ListView.builder( //ใช้Listviewเพื่อให้หน้าจอสกอได้และรองรับข้อมูลเยอะๆ
+      body: ListView.builder(
+        //ใช้Listviewเพื่อให้หน้าจอสกอได้และรองรับข้อมูลเยอะๆ
         padding: const EdgeInsets.all(20),
         itemCount: hotlineList.length + 1,
         itemBuilder: (context, index) {
